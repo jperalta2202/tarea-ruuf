@@ -36,6 +36,17 @@ Tu solución debe pasar los siguientes casos de prueba:
 
 Deja acá el link a tu video explicando tu solución con tus palabras
 
+- [Ver en Loom](https://www.loom.com/share/2b3d1f5aed5749f799940c6a7fe01889)
+- Vista previa incrustada:
+  <div align="center">
+    <iframe
+      src="https://www.loom.com/embed/2b3d1f5aed5749f799940c6a7fe01889"
+      frameborder="0"
+      allowfullscreen
+      style="width: 100%; max-width: 720px; aspect-ratio: 16 / 9; border-radius: 12px;">
+    </iframe>
+  </div>
+
 ---
 
 ## 💰 Bonus (Opcional)
@@ -59,4 +70,3 @@ Si completaste alguno de los ejercicios bonus, explica tu solución aquí:
 ## 🤔 Supuestos y Decisiones
 
 *[Si tuviste que tomar algún supuesto o decisión de diseño, explícalo aquí]*
-
